@@ -1,19 +1,19 @@
 terraform {
   required_version = ">= 1.0"
- 
+
   required_providers {
     genesyscloud = {
-      source  = "mypurecloud/genesyscloud"
+      source = "mypurecloud/genesyscloud"
     }
   }
 
-  
- cloud {
+
+  cloud {
     organization = "Capgemini_Genesys"
     workspaces {
       name = "genesys-poc"
     }
   }
 }
- 
-provider "genesyscloud" { }
+
+provider "genesyscloud" {}
